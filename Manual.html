@@ -6701,7 +6701,7 @@ Step 2: Build a dependency graph from <i>S</i>.
 </div>
 
 <p>
-Step 3: Get a subgraph from the symbols from <i>L</i>.
+Step 3: Get a subgraph around the symbols from <i>L</i>.
 </p>
 
 <div class="highlight">
@@ -6721,9 +6721,9 @@ Step 3: Get a subgraph from the symbols from <i>L</i>.
 </div>
 
 <p>
-If you use multiple third-party libraries, you don't have to to repeat all
-these steps for each one of them.  You can either extract symbols from all of
-them in one call or supply multiple <code>-scope-includes-list</code> switches to
+If you use multiple third-party libraries, you don't have to repeat all these
+steps for each one of them.  You can either extract symbols from all of them
+in one call or supply multiple <code>-scope-includes-list</code> switches to
 <code>DependencyReporter</code>.  Either way, in the end, you will get a single text file
 that has all the symbols across all third-party libraries.
 </p>
@@ -6734,8 +6734,8 @@ You can pass it to <code>JarJarDiff</code> to limit the report to these elements
 </p>
 
 <p>
-Step 4: Get the differences between <i>L</i> and <i>L'</i>, narrowed down the differences
-to what is used by <i>S</i>.
+Step 4: Get the differences between <i>L</i> and <i>L'</i>, narrowing down the
+differences to what is actively being used by <i>S</i>.
 </p>
 
 <div class="highlight">
@@ -6766,9 +6766,9 @@ Step 5: Convert to HTML
 </div>
 
 <p>
-The level of detail in the final report depends on which what parameters you
-use with <code>JarJarDiff</code>.  This example focuses exclusively on those parts of the
-<i>L</i> that you are actually using in <i>S</i>.
+The level of detail in the final report depends on which parameters you use
+with <code>JarJarDiff</code>.  This example focuses exclusively on those parts of the <i>L</i>
+that you are actually using in <i>S</i>.
 </p>
 
 <a name="TheDependencyFinderUserManual_BringingItAllTogether_ComputingtheD'Metric"></a>
