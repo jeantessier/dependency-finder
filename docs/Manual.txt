@@ -5237,7 +5237,7 @@ Step 2: Build a dependency graph from _S_.
 
 </div>
 
-Step 3: Get a subgraph from the symbols from _L_.
+Step 3: Get a subgraph around the symbols from _L_.
 
 <div class="highlight">
 
@@ -5251,17 +5251,17 @@ Step 3: Get a subgraph from the symbols from _L_.
 
 </div>
 
-If you use multiple third-party libraries, you don't have to to repeat all
-these steps for each one of them.  You can either extract symbols from all of
-them in one call or supply multiple =-scope-includes-list= switches to
+If you use multiple third-party libraries, you don't have to repeat all these
+steps for each one of them.  You can either extract symbols from all of them
+in one call, or supply multiple =-scope-includes-list= switches to
 =DependencyReporter=.  Either way, in the end, you will get a single text file
 that has all the symbols across all third-party libraries.
 
 Now, =_S_-_L_.symbols.txt= has the list of all elements from _L_ used in _S_.
 You can pass it to =JarJarDiff= to limit the report to these elements only.
 
-Step 4: Get the differences between _L_ and _L'_, narrowed down the differences
-to what is used by _S_.
+Step 4: Get the differences between _L_ and _L'_, narrowing down the
+differences to what is actively being used by _S_.
 
 <div class="highlight">
 
@@ -5284,9 +5284,9 @@ Step 5: Convert to HTML
 
 </div>
 
-The level of detail in the final report depends on which what parameters you
-use with =JarJarDiff=.  This example focuses exclusively on those parts of the
-_L_ that you are actually using in _S_.
+The level of detail in the final report depends on which parameters you use
+with =JarJarDiff=.  This example focuses exclusively on those parts of the _L_
+that you are actually using in _S_.
 
 ---+++ Computing the D' Metric
 
